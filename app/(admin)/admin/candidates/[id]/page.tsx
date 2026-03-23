@@ -78,15 +78,15 @@ export default async function CandidateDetailPage({ params }: PageProps) {
                 <div className="dc-section">
                     <div className="dc-title font-mono">PROFILE</div>
                     <div className="profile-grid">
-                        <div className="pf-item"><span className="pk font-mono">ROLES</span><span className="pv">{application.roles.join(', ')}</span></div>
-                        <div className="pf-item"><span className="pk font-mono">COMMITMENT</span><span className="pv">{application.commitment}</span></div>
+                        <div className="pf-item"><span className="pk font-mono">IOT SKILLS</span><span className="pv">{application.roles.join(', ')}</span></div>
+                        <div className="pf-item"><span className="pk font-mono">AVAILABILITY</span><span className="pv">{application.commitment}</span></div>
                         <div className="pf-item"><span className="pk font-mono">EXPERIENCE</span><span className="pv">{application.experience === 10 ? '10+ yrs' : `${application.experience} yr${application.experience !== 1 ? 's' : ''}`}</span></div>
-                        <div className="pf-item"><span className="pk font-mono">EQUITY INTEREST</span><span className="pv">{application.equityInterest}</span></div>
+                        <div className="pf-item"><span className="pk font-mono">FACTORY VISIT READINESS</span><span className="pv">{application.equityInterest}</span></div>
                         {application.phone && <div className="pf-item"><span className="pk font-mono">PHONE</span><span className="pv">{application.phone}</span></div>}
                         {application.portfolio && <div className="pf-item"><span className="pk font-mono">PORTFOLIO</span><a href={application.portfolio} target="_blank" rel="noopener noreferrer" className="pv link">{application.portfolio}</a></div>}
                     </div>
                     <div className="traits-section">
-                        <div className="pk font-mono" style={{ marginBottom: 8 }}>TRAITS</div>
+                        <div className="pk font-mono" style={{ marginBottom: 8 }}>FIT INDICATORS</div>
                         <div className="traits-list">
                             {application.traits.map((t: string) => <span key={t} className="trait-chip">{t}</span>)}
                         </div>

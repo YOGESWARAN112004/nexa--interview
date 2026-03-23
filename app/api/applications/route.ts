@@ -13,7 +13,13 @@ export async function POST(req: Request) {
     } = body
 
     // Validate required fields
-    if (!roles?.length || !commitment || !traits?.length || !equityInterest || !motivation) {
+    if (
+        !Array.isArray(roles) || roles.length < 2 || roles.length > 3 ||
+        !commitment ||
+        !Array.isArray(traits) || traits.length < 3 ||
+        !equityInterest ||
+        !motivation || motivation.trim().length < 50
+    ) {
         return NextResponse.json({ error: 'Missing required fields' }, { status: 400 })
     }
 

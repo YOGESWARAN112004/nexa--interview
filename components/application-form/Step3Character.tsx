@@ -3,16 +3,24 @@
 import { useFormStore } from '@/store/formStore'
 
 const TRAITS = [
-    'Ownership mindset', 'Self-starter', 'Systems thinker',
-    'Fast learner', 'Honest feedback', 'Ships fast',
-    'Obsessed with quality', 'Async communicator', 'Long-term thinker',
-    'Builder mentality', 'Comfortable with ambiguity', 'High agency',
+    'ECE / EEE background',
+    'Mechatronics / Instrumentation background',
+    'CSE with hardware project interest',
+    '3rd year student',
+    'Final year student',
+    'Built at least one Arduino/ESP32 project',
+    'Comfortable with multimeter/basic circuits',
+    'Interested in sensors and machine automation',
+    'Can debug in real-world noisy environments',
+    'Willing to learn quickly and iterate on field feedback',
+    'Comfortable with startup-style ownership',
+    'Interested in end-to-end product development',
 ]
 
 const EQUITY_OPTIONS = [
-    "Yes, that's why I'm here",
-    'Maybe after I prove myself',
-    'No, just the pay',
+    'Yes, I can travel to Tiruppur when needed',
+    'Sometimes, with prior notice',
+    'No, remote only',
 ]
 
 export default function Step3Character() {
@@ -22,11 +30,11 @@ export default function Step3Character() {
 
     return (
         <div>
-            <div className="section-title">Your character</div>
-            <p className="section-sub">Skills are table stakes. This is what actually matters to us.</p>
+            <div className="section-title">Internship fit</div>
+            <p className="section-sub">Tell us if your background and working style fit this hands-on IoT internship.</p>
 
             <div className="field">
-                <label className="label">What describes you? <span className="req">*</span> (pick at least 3)</label>
+                <label className="label">What best describes your profile? <span className="req">*</span> (pick at least 3)</label>
                 <div className="trait-grid">
                     {TRAITS.map((t) => (
                         <div
@@ -42,7 +50,7 @@ export default function Step3Character() {
             </div>
 
             <div className="field" style={{ marginTop: 8 }}>
-                <label className="label">Are you interested in equity / stakes? <span className="req">*</span></label>
+                <label className="label">Factory visits may be needed for testing. Are you open to that? <span className="req">*</span></label>
                 <div className="radio-group">
                     {EQUITY_OPTIONS.map((c) => (
                         <div
@@ -59,7 +67,7 @@ export default function Step3Character() {
             <div className="btn-row">
                 <button className="btn btn-ghost" onClick={prevStep}>← Back</button>
                 <button className="btn btn-primary" onClick={nextStep} disabled={!canProceed}>
-                    Next: Your Pitch →
+                    Next: Final Pitch →
                 </button>
             </div>
 

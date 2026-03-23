@@ -7,7 +7,7 @@ import Step2Skills from './Step2Skills'
 import Step3Character from './Step3Character'
 import Step4Pitch from './Step4Pitch'
 
-const STEPS = ['You', 'Skills', 'Character', 'Pitch']
+const STEPS = ['Profile', 'Skills', 'Fit', 'Pitch']
 
 export default function ApplicationForm() {
     const { step } = useFormStore()

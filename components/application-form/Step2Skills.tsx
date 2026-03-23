@@ -3,22 +3,22 @@
 import { useFormStore } from '@/store/formStore'
 
 const ROLES = [
-    { id: 'copywriting', name: 'Copywriting', track: 'marketing' },
-    { id: 'scriptwriting', name: 'Scriptwriting', track: 'marketing' },
-    { id: 'sales', name: 'Sales', track: 'marketing' },
-    { id: 'content_marketing', name: 'Content Marketing', track: 'marketing' },
-    { id: 'video_editing', name: 'Video Editing', track: 'marketing' },
-    { id: 'agent_engineering', name: 'Agent Engineering', track: 'engineering' },
-    { id: 'deep_learning', name: 'Deep Learning', track: 'engineering' },
-    { id: 'fullstack', name: 'Full Stack', track: 'engineering' },
-    { id: 'devops', name: 'DevOps', track: 'engineering' },
+    { id: 'basic_electronics', name: 'Basic Electronics & Circuits', track: 'core' },
+    { id: 'esp32_arduino', name: 'ESP32 / Arduino Programming', track: 'core' },
+    { id: 'sensor_interfacing', name: 'Sensor Interfacing (IR/Vibration)', track: 'core' },
+    { id: 'debugging_hardware', name: 'Hands-on Hardware Debugging', track: 'core' },
+    { id: 'iot_interest', name: 'Strong Interest in IoT & Automation', track: 'core' },
+    { id: 'mqtt', name: 'MQTT / IoT Protocols', track: 'good_to_have' },
+    { id: 'raspberry_pi', name: 'Raspberry Pi', track: 'good_to_have' },
+    { id: 'web_mobile_dashboards', name: 'Web/Mobile Dashboard Basics', track: 'good_to_have' },
+    { id: 'wifi_cloud_data', name: 'Sending Data to Cloud via WiFi', track: 'good_to_have' },
 ]
 
-const COMMITMENTS = ['Full-time', 'Part-time', 'Freelance / Project']
+const COMMITMENTS = ['Can commit 20+ hrs/week', 'Can commit 10-20 hrs/week', 'Project-based availability']
 
 const trackColors: Record<string, string> = {
-    marketing: 'var(--accent2)',
-    engineering: 'var(--blue)',
+    core: 'var(--accent2)',
+    good_to_have: 'var(--blue)',
 }
 
 export default function Step2Skills() {
@@ -29,21 +29,21 @@ export default function Step2Skills() {
     const expLabel = experience === 10 ? '10+ yrs' : `${experience} yr${experience !== 1 ? 's' : ''}`
 
     const roleHint =
-        roles.length === 0 ? 'Pick 2 or 3 skills you genuinely own.' :
-            roles.length === 1 ? 'Pick one more — we want multi-skilled people.' :
-                roles.length === 2 ? '✓ Great. Add one more if it fits.' : '✓ Perfect combo.'
+        roles.length === 0 ? 'Pick 2 or 3 areas you can handle confidently.' :
+            roles.length === 1 ? 'Pick one more to show practical readiness.' :
+                roles.length === 2 ? '✓ Good baseline. Add one more if relevant.' : '✓ Strong fit profile.'
 
     return (
         <div>
-            <div className="section-title">Your skill stack</div>
-            <p className="section-sub">Pick 2–3 things you can actually do. We want generalists who go deep.</p>
+            <div className="section-title">Your IoT skill stack</div>
+            <p className="section-sub">Pick 2–3 skills that best represent your current hands-on capability.</p>
 
             <div className="track-legend">
                 <div className="track-legend-item">
-                    <div className="track-dot" style={{ background: 'var(--accent2)' }} /> Marketing
+                    <div className="track-dot" style={{ background: 'var(--accent2)' }} /> Core
                 </div>
                 <div className="track-legend-item">
-                    <div className="track-dot" style={{ background: 'var(--blue)' }} /> Engineering
+                    <div className="track-dot" style={{ background: 'var(--blue)' }} /> Good to have
                 </div>
             </div>
 
@@ -68,7 +68,7 @@ export default function Step2Skills() {
 
             {/* Commitment */}
             <div className="field" style={{ marginTop: 24 }}>
-                <label className="label">Commitment <span className="req">*</span></label>
+                <label className="label">Internship availability <span className="req">*</span></label>
                 <div className="radio-group">
                     {COMMITMENTS.map((c) => (
                         <div
@@ -84,7 +84,7 @@ export default function Step2Skills() {
 
             {/* Experience slider */}
             <div className="field">
-                <label className="label">Years of relevant experience</label>
+                <label className="label">Years of relevant embedded/IoT experience</label>
                 <input
                     type="range" min={0} max={10} step={1} value={experience}
                     onChange={(e) => setField('experience', Number(e.target.value))}
@@ -100,7 +100,7 @@ export default function Step2Skills() {
             <div className="btn-row">
                 <button className="btn btn-ghost" onClick={prevStep}>← Back</button>
                 <button className="btn btn-primary" onClick={nextStep} disabled={!canProceed}>
-                    Next: Character →
+                    Next: Internship Fit →
                 </button>
             </div>
 

@@ -12,8 +12,8 @@ export default function Step1Personal() {
 
     return (
         <div>
-            <div className="section-title">Who are you?</div>
-            <p className="section-sub">The basics. Keep it real.</p>
+            <div className="section-title">Your profile</div>
+            <p className="section-sub">Basic details so we can contact you for the internship process.</p>
 
             <div className="field-row">
                 <div className="field">
@@ -46,17 +46,17 @@ export default function Step1Personal() {
                         type="tel"
                         value={phone}
                         onChange={(e) => setField('phone', e.target.value)}
-                        placeholder="+91 XXXXX XXXXX"
+                        placeholder="Phone / WhatsApp number"
                     />
                 </div>
                 <div className="field">
-                    <label className="label">Portfolio / LinkedIn / GitHub</label>
+                    <label className="label">GitHub / LinkedIn / Project Link</label>
                     <input
                         className="input-field"
                         type="url"
                         value={portfolio}
                         onChange={(e) => setField('portfolio', e.target.value)}
-                        placeholder="https://"
+                        placeholder="Project/demo link (optional)"
                     />
                 </div>
             </div>
@@ -72,7 +72,7 @@ export default function Step1Personal() {
                     onClick={handleNext}
                     disabled={!name.trim() || !email.trim()}
                 >
-                    Next: Skills →
+                    Next: IoT Skills →
                 </button>
             </div>
 

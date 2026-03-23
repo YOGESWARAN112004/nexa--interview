@@ -62,17 +62,17 @@ export default function Step4Pitch({ onSuccess }: Props) {
 
     return (
         <div>
-            <div className="section-title">Your pitch</div>
-            <p className="section-sub">One chance to make us stop scrolling. No fluff.</p>
+            <div className="section-title">Your final pitch</div>
+            <p className="section-sub">Show us why you are the right person to build and debug real IoT devices.</p>
 
             <div className="field">
-                <label className="label">Why do you want to be here? <span className="req">*</span></label>
+                <label className="label">Why do you want this IoT / Embedded internship? <span className="req">*</span></label>
                 <textarea
                     className="input-field"
                     style={{ minHeight: 120, resize: 'vertical' }}
                     value={motivation}
                     onChange={(e) => setField('motivation', e.target.value)}
-                    placeholder="What pulled you here? What are you trying to build or become? Be specific."
+                    placeholder="Tell us your interest in IoT/automation, hardware work, and what you want to build in this role."
                     maxLength={800}
                 />
                 <div className="char-counter" style={{ color: isValid ? 'var(--green)' : 'var(--muted)' }}>
@@ -81,13 +81,13 @@ export default function Step4Pitch({ onSuccess }: Props) {
             </div>
 
             <div className="field">
-                <label className="label">Give us one example where you took ownership of something without being asked</label>
+                <label className="label">Share one hardware/IoT project or debugging example you are proud of</label>
                 <textarea
                     className="input-field"
                     style={{ minHeight: 90, resize: 'vertical' }}
                     value={ownershipEg}
                     onChange={(e) => setField('ownershipEg', e.target.value)}
-                    placeholder="Optional but powerful. What did you do, and what happened?"
+                    placeholder="Optional but useful. Mention components used, your role, and the result."
                     maxLength={500}
                 />
             </div>

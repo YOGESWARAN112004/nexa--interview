@@ -22,20 +22,20 @@ export default async function ApplyPage() {
             <div className="apply-header">
                 <div className="badge">
                     <span className="badge-dot" />
-                    We&apos;re Hiring
+                    Internship Opening
                 </div>
                 <h1>
-                    Build something<br />
-                    <span style={{ color: 'var(--accent)' }}>that matters.</span>
+                    IoT / Embedded Systems<br />
+                    <span style={{ color: 'var(--accent)' }}>Intern</span>
                 </h1>
                 <p className="subhead">
-                    We don&apos;t hire specialists who think in silos. We want people who own outcomes,
-                    connect dots, and take initiative without being told.
+                    Build a real IoT retrofit device for textile sewing machines. You&apos;ll work with
+                    ESP32/Arduino, sensors, MQTT, and factory-grade debugging from prototype to deployment.
                 </p>
                 <div className="perks">
-                    <div className="perk"><span className="perk-dot" style={{ background: 'var(--accent)' }} />₹3K / month base</div>
-                    <div className="perk"><span className="perk-dot" style={{ background: 'var(--accent2)' }} />Equity after tenure</div>
-                    <div className="perk"><span className="perk-dot" style={{ background: 'var(--green)' }} />Stipend on merit</div>
+                    <div className="perk"><span className="perk-dot" style={{ background: 'var(--accent)' }} />Initially remote</div>
+                    <div className="perk"><span className="perk-dot" style={{ background: 'var(--accent2)' }} />Factory visits: Tiruppur</div>
+                    <div className="perk"><span className="perk-dot" style={{ background: 'var(--green)' }} />Opportunity for full-time + equity after tenure</div>
                 </div>
             </div>
             <ApplicationForm />

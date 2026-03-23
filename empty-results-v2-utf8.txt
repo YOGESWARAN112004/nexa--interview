@@ -1,0 +1,78 @@
+﻿Found 11 COMPLETED interviews recently.
+User: Abu Talha | Email: abu7860talha@gmail.com
+- ID: cmms0o9m60003gow64ko6k3ll
+- Transcript length: 0
+- Has AI Feedback: false
+- Status: COMPLETED
+- Updated At: Sun Mar 15 2026 22:56:37 GMT+0530 (India Standard Time)
+---
+User: Yazin H | Email: yazinh52@gmail.com
+- ID: cmmqbbh7200037bonbwvug38w
+- Transcript length: 9
+- Has AI Feedback: true
+- Status: COMPLETED
+- Updated At: Sat Mar 14 2026 18:10:43 GMT+0530 (India Standard Time)
+---
+User: Abhisek J | Email: abhisekjt2005@gmail.com
+- ID: cmmpvo56x0003yua9fi18qxss
+- Transcript length: 95
+- Has AI Feedback: true
+- Status: COMPLETED
+- Updated At: Sat Mar 14 2026 11:02:12 GMT+0530 (India Standard Time)
+---
+User: Naveen Alex | Email: naveenalex565@gmail.com
+- ID: cmmp455bg00032bqbk847dukn
+- Transcript length: 176
+- Has AI Feedback: true
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 22:11:55 GMT+0530 (India Standard Time)
+---
+User: Reshvitha Velduri | Email: reshvitha.v@gmail.com
+- ID: cmmp2oraw0003jc3vkkw3n9nq
+- Transcript length: 184
+- Has AI Feedback: true
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 21:31:33 GMT+0530 (India Standard Time)
+---
+User: Unknown | Email: nitin252007@gmail.com
+- ID: cmmoqs66i0003phfxmm5v1h8w
+- Transcript length: 206
+- Has AI Feedback: true
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 15:58:23 GMT+0530 (India Standard Time)
+---
+User: uthkarsh singh | Email: singhuthkarsh10@gmail.com
+- ID: cmmoppne300031px8tq8wy6po
+- Transcript length: 38
+- Has AI Feedback: true
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 15:39:01 GMT+0530 (India Standard Time)
+---
+User: Grewbie Technologies | Email: grewbietechnologies@gmail.com
+- ID: cmmomed2r000dumbnr3yaiz3p
+- Transcript length: 0
+- Has AI Feedback: false
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 14:02:56 GMT+0530 (India Standard Time)
+---
+User: roblox warrior | Email: funzon007er@gmail.com
+- ID: cmmoiommq0007f04p9cr76j7g
+- Transcript length: 0
+- Has AI Feedback: false
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 12:11:59 GMT+0530 (India Standard Time)
+---
+User: Yogeswaran | Email: 12147yogeshwaransnm@gmail.com
+- ID: cmmofy7rx000314i3ygt1lc1g
+- Transcript length: 0
+- Has AI Feedback: false
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 12:06:30 GMT+0530 (India Standard Time)
+---
+User: yogeswaran s | Email: 4002yogeswaran@gmail.com
+- ID: cmmoiie060003f04pbp5nlob0
+- Transcript length: 0
+- Has AI Feedback: false
+- Status: COMPLETED
+- Updated At: Fri Mar 13 2026 11:56:32 GMT+0530 (India Standard Time)
+---
